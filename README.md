@@ -24,7 +24,7 @@ pip install antlr4-python3-runtime
 
 ## الكلمات اللي بتضيفها
 
-**575 عنصراً عربياً** (الدوال: 512، الثوابت: 63).
+**562 عنصراً عربياً** (الدوال: 507، الثوابت: 55).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -203,7 +203,6 @@ pip install antlr4-python3-runtime
 | `أنتلر4_اتن_سيمانتيك_كونتيكست_محمول` | `antlr4.atn.SemanticContext.Predicate` | دالة |
 | `أنتلر4_اتن_سيمانتيك_كونتيكست_محمول_يفال` | `antlr4.atn.SemanticContext.Predicate.eval` | دالة |
 | `أنتلر4_اتن_سيمانتيك_كونتيكست_ور_كونتيكست` | `antlr4.atn.SemanticContext.orContext` | دالة |
-| `أنتلر4_اتن_سيمانتيك_كونتيكست_يمبتي_سيمانتيك_كونتيكست` | `antlr4.atn.SemanticContext.EmptySemanticContext` | دالة |
 | `أنتلر4_اتن_ليكسير_ATN_سيمولاتور_سيم_حالة` | `antlr4.atn.LexerATNSimulator.SimState` | دالة |
 | `أنتلر4_اتن_ليكسير_ATN_سيمولاتور_سيم_حالة_ريسيت` | `antlr4.atn.LexerATNSimulator.SimState.reset` | دالة |
 | `أنتلر4_اتن_ليكسير_ATN_سيمولاتور_ليكسير_ATN_سيمولاتور` | `antlr4.atn.LexerATNSimulator.LexerATNSimulator` | دالة |
@@ -520,10 +519,6 @@ pip install antlr4-python3-runtime
 | `أنتلر4_كسباث_X_مسار_X_مسار_ويلدكارد_يليمينت_يفالوات` | `antlr4.xpath.XPath.XPathWildcardElement.evaluate` | دالة |
 | `أنتلر4_كسباث_X_مسار_X_مسار_يفالوات` | `antlr4.xpath.XPath.XPath.evaluate` | دالة |
 | `أنتلر4_كسباث_X_مسار_X_مسار_يليمينت` | `antlr4.xpath.XPath.XPathElement` | دالة |
-| `أنتلر4_كسباث_X_مسار_ليكسير_X_مسار_ليكسير` | `antlr4.xpath.XPathLexer.XPathLexer` | دالة |
-| `أنتلر4_كسباث_X_مسار_ليكسير_X_مسار_ليكسير_ID_اكتيون` | `antlr4.xpath.XPathLexer.XPathLexer.ID_action` | دالة |
-| `أنتلر4_كسباث_X_مسار_ليكسير_X_مسار_ليكسير_اكتيون` | `antlr4.xpath.XPathLexer.XPathLexer.action` | دالة |
-| `أنتلر4_كسباث_X_مسار_ليكسير_سيرياليزيد_ATN` | `antlr4.xpath.XPathLexer.serializedATN` | دالة |
 | `أنتلر4_كومون_توكين_فاكتوري_توكين_فاكتوري` | `antlr4.CommonTokenFactory.TokenFactory` | دالة |
 | `أنتلر4_كومون_توكين_فاكتوري_كومون_توكين_فاكتوري` | `antlr4.CommonTokenFactory.CommonTokenFactory` | دالة |
 | `أنتلر4_كومون_توكين_فاكتوري_كومون_توكين_فاكتوري_إنشاء` | `antlr4.CommonTokenFactory.CommonTokenFactory.create` | دالة |
@@ -595,11 +590,3 @@ pip install antlr4-python3-runtime
 | `أنتلر4_توكين_تدفق_ريوريتير_توكين_تدفق_ريوريتير_بروجرام_INIT_SIZE` | `antlr4.TokenStreamRewriter.TokenStreamRewriter.PROGRAM_INIT_SIZE` | ثابت |
 | `أنتلر4_كسباث_X_مسار_X_مسار_NOT` | `antlr4.xpath.XPath.XPath.NOT` | ثابت |
 | `أنتلر4_كسباث_X_مسار_X_مسار_ويلدكارد` | `antlr4.xpath.XPath.XPath.WILDCARD` | ثابت |
-| `أنتلر4_كسباث_X_مسار_ليكسير_X_مسار_ليكسير_BANG` | `antlr4.xpath.XPathLexer.XPathLexer.BANG` | ثابت |
-| `أنتلر4_كسباث_X_مسار_ليكسير_X_مسار_ليكسير_ID` | `antlr4.xpath.XPathLexer.XPathLexer.ID` | ثابت |
-| `أنتلر4_كسباث_X_مسار_ليكسير_X_مسار_ليكسير_ROOT` | `antlr4.xpath.XPathLexer.XPathLexer.ROOT` | ثابت |
-| `أنتلر4_كسباث_X_مسار_ليكسير_X_مسار_ليكسير_RULE_REF` | `antlr4.xpath.XPathLexer.XPathLexer.RULE_REF` | ثابت |
-| `أنتلر4_كسباث_X_مسار_ليكسير_X_مسار_ليكسير_TOKEN_REF` | `antlr4.xpath.XPathLexer.XPathLexer.TOKEN_REF` | ثابت |
-| `أنتلر4_كسباث_X_مسار_ليكسير_X_مسار_ليكسير_انيوهير` | `antlr4.xpath.XPathLexer.XPathLexer.ANYWHERE` | ثابت |
-| `أنتلر4_كسباث_X_مسار_ليكسير_X_مسار_ليكسير_نص` | `antlr4.xpath.XPathLexer.XPathLexer.STRING` | ثابت |
-| `أنتلر4_كسباث_X_مسار_ليكسير_X_مسار_ليكسير_ويلدكارد` | `antlr4.xpath.XPathLexer.XPathLexer.WILDCARD` | ثابت |

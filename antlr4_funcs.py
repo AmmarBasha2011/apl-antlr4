@@ -184,7 +184,6 @@ ANTLR4_FUNCS = {
     "أنتلر4_اتن_سيمانتيك_كونتيكست_محمول": "antlr4.atn.SemanticContext.Predicate",
     "أنتلر4_اتن_سيمانتيك_كونتيكست_محمول_يفال": "antlr4.atn.SemanticContext.Predicate.eval",
     "أنتلر4_اتن_سيمانتيك_كونتيكست_ور_كونتيكست": "antlr4.atn.SemanticContext.orContext",
-    "أنتلر4_اتن_سيمانتيك_كونتيكست_يمبتي_سيمانتيك_كونتيكست": "antlr4.atn.SemanticContext.EmptySemanticContext",
     "أنتلر4_اتن_ليكسير_ATN_سيمولاتور_سيم_حالة": "antlr4.atn.LexerATNSimulator.SimState",
     "أنتلر4_اتن_ليكسير_ATN_سيمولاتور_سيم_حالة_ريسيت": "antlr4.atn.LexerATNSimulator.SimState.reset",
     "أنتلر4_اتن_ليكسير_ATN_سيمولاتور_ليكسير_ATN_سيمولاتور": "antlr4.atn.LexerATNSimulator.LexerATNSimulator",
@@ -501,10 +500,6 @@ ANTLR4_FUNCS = {
     "أنتلر4_كسباث_X_مسار_X_مسار_ويلدكارد_يليمينت_يفالوات": "antlr4.xpath.XPath.XPathWildcardElement.evaluate",
     "أنتلر4_كسباث_X_مسار_X_مسار_يفالوات": "antlr4.xpath.XPath.XPath.evaluate",
     "أنتلر4_كسباث_X_مسار_X_مسار_يليمينت": "antlr4.xpath.XPath.XPathElement",
-    "أنتلر4_كسباث_X_مسار_ليكسير_X_مسار_ليكسير": "antlr4.xpath.XPathLexer.XPathLexer",
-    "أنتلر4_كسباث_X_مسار_ليكسير_X_مسار_ليكسير_ID_اكتيون": "antlr4.xpath.XPathLexer.XPathLexer.ID_action",
-    "أنتلر4_كسباث_X_مسار_ليكسير_X_مسار_ليكسير_اكتيون": "antlr4.xpath.XPathLexer.XPathLexer.action",
-    "أنتلر4_كسباث_X_مسار_ليكسير_سيرياليزيد_ATN": "antlr4.xpath.XPathLexer.serializedATN",
     "أنتلر4_كومون_توكين_فاكتوري_توكين_فاكتوري": "antlr4.CommonTokenFactory.TokenFactory",
     "أنتلر4_كومون_توكين_فاكتوري_كومون_توكين_فاكتوري": "antlr4.CommonTokenFactory.CommonTokenFactory",
     "أنتلر4_كومون_توكين_فاكتوري_كومون_توكين_فاكتوري_إنشاء": "antlr4.CommonTokenFactory.CommonTokenFactory.create",
@@ -579,17 +574,9 @@ ANTLR4_CONSTS = {
     "أنتلر4_توكين_تدفق_ريوريتير_توكين_تدفق_ريوريتير_بروجرام_INIT_SIZE": "antlr4.TokenStreamRewriter.TokenStreamRewriter.PROGRAM_INIT_SIZE",
     "أنتلر4_كسباث_X_مسار_X_مسار_NOT": "antlr4.xpath.XPath.XPath.NOT",
     "أنتلر4_كسباث_X_مسار_X_مسار_ويلدكارد": "antlr4.xpath.XPath.XPath.WILDCARD",
-    "أنتلر4_كسباث_X_مسار_ليكسير_X_مسار_ليكسير_BANG": "antlr4.xpath.XPathLexer.XPathLexer.BANG",
-    "أنتلر4_كسباث_X_مسار_ليكسير_X_مسار_ليكسير_ID": "antlr4.xpath.XPathLexer.XPathLexer.ID",
-    "أنتلر4_كسباث_X_مسار_ليكسير_X_مسار_ليكسير_ROOT": "antlr4.xpath.XPathLexer.XPathLexer.ROOT",
-    "أنتلر4_كسباث_X_مسار_ليكسير_X_مسار_ليكسير_RULE_REF": "antlr4.xpath.XPathLexer.XPathLexer.RULE_REF",
-    "أنتلر4_كسباث_X_مسار_ليكسير_X_مسار_ليكسير_TOKEN_REF": "antlr4.xpath.XPathLexer.XPathLexer.TOKEN_REF",
-    "أنتلر4_كسباث_X_مسار_ليكسير_X_مسار_ليكسير_انيوهير": "antlr4.xpath.XPathLexer.XPathLexer.ANYWHERE",
-    "أنتلر4_كسباث_X_مسار_ليكسير_X_مسار_ليكسير_نص": "antlr4.xpath.XPathLexer.XPathLexer.STRING",
-    "أنتلر4_كسباث_X_مسار_ليكسير_X_مسار_ليكسير_ويلدكارد": "antlr4.xpath.XPathLexer.XPathLexer.WILDCARD",
 }
 
-IMPORT_MODULES = ['antlr4', 'antlr4.BufferedTokenStream', 'antlr4.CommonTokenFactory', 'antlr4.CommonTokenStream', 'antlr4.FileStream', 'antlr4.InputStream', 'antlr4.IntervalSet', 'antlr4.LL1Analyzer', 'antlr4.Lexer', 'antlr4.ListTokenSource', 'antlr4.Parser', 'antlr4.ParserInterpreter', 'antlr4.ParserRuleContext', 'antlr4.PredictionContext', 'antlr4.Recognizer', 'antlr4.RuleContext', 'antlr4.StdinStream', 'antlr4.Token', 'antlr4.TokenStreamRewriter', 'antlr4.Utils', 'antlr4.atn.ATN', 'antlr4.atn.ATNConfig', 'antlr4.atn.ATNConfigSet', 'antlr4.atn.ATNDeserializationOptions', 'antlr4.atn.ATNDeserializer', 'antlr4.atn.ATNSimulator', 'antlr4.atn.ATNState', 'antlr4.atn.ATNType', 'antlr4.atn.LexerATNSimulator', 'antlr4.atn.LexerAction', 'antlr4.atn.LexerActionExecutor', 'antlr4.atn.ParserATNSimulator', 'antlr4.atn.PredictionMode', 'antlr4.atn.SemanticContext', 'antlr4.atn.Transition', 'antlr4.dfa.DFA', 'antlr4.dfa.DFASerializer', 'antlr4.dfa.DFAState', 'antlr4.error.DiagnosticErrorListener', 'antlr4.error.ErrorListener', 'antlr4.error.ErrorStrategy', 'antlr4.error.Errors', 'antlr4.tree.Chunk', 'antlr4.tree.ParseTreeMatch', 'antlr4.tree.ParseTreePattern', 'antlr4.tree.ParseTreePatternMatcher', 'antlr4.tree.RuleTagToken', 'antlr4.tree.TokenTagToken', 'antlr4.tree.Tree', 'antlr4.tree.Trees', 'antlr4.xpath.XPath', 'antlr4.xpath.XPathLexer']
+IMPORT_MODULES = ['antlr4', 'antlr4.BufferedTokenStream', 'antlr4.CommonTokenFactory', 'antlr4.CommonTokenStream', 'antlr4.FileStream', 'antlr4.InputStream', 'antlr4.IntervalSet', 'antlr4.LL1Analyzer', 'antlr4.Lexer', 'antlr4.ListTokenSource', 'antlr4.Parser', 'antlr4.ParserInterpreter', 'antlr4.ParserRuleContext', 'antlr4.PredictionContext', 'antlr4.Recognizer', 'antlr4.RuleContext', 'antlr4.StdinStream', 'antlr4.Token', 'antlr4.TokenStreamRewriter', 'antlr4.Utils', 'antlr4.atn.ATN', 'antlr4.atn.ATNConfig', 'antlr4.atn.ATNConfigSet', 'antlr4.atn.ATNDeserializationOptions', 'antlr4.atn.ATNDeserializer', 'antlr4.atn.ATNSimulator', 'antlr4.atn.ATNState', 'antlr4.atn.ATNType', 'antlr4.atn.LexerATNSimulator', 'antlr4.atn.LexerAction', 'antlr4.atn.LexerActionExecutor', 'antlr4.atn.ParserATNSimulator', 'antlr4.atn.PredictionMode', 'antlr4.atn.SemanticContext', 'antlr4.atn.Transition', 'antlr4.dfa.DFA', 'antlr4.dfa.DFASerializer', 'antlr4.dfa.DFAState', 'antlr4.error.DiagnosticErrorListener', 'antlr4.error.ErrorListener', 'antlr4.error.ErrorStrategy', 'antlr4.error.Errors', 'antlr4.tree.Chunk', 'antlr4.tree.ParseTreeMatch', 'antlr4.tree.ParseTreePattern', 'antlr4.tree.ParseTreePatternMatcher', 'antlr4.tree.RuleTagToken', 'antlr4.tree.TokenTagToken', 'antlr4.tree.Tree', 'antlr4.tree.Trees', 'antlr4.xpath.XPath']
 IMPORT_CHECK = r"(?<![\w.])(?:antlr4)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
