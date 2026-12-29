@@ -1,3 +1,5 @@
+Last updated: 2026-12-03
+
 # مكتبة antlr4 للغة APL
 
 وقت تشغيل ANTLR. كلمات عربية للغة APL تلف حزمة Python الحقيقية `antlr4`.
